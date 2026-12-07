@@ -113,7 +113,7 @@ Status: ${PORTFOLIO_OWNER.status}`,
       case 'edu':
         newLogs.push({
           type: 'output',
-          text: `METROPOLITAN UNIVERSITY (Sylhet, Bangladesh)
+          text: `METROPOLITAN UNIVERSITY (sylhet, Bangladesh)
 Discipline: B.Sc. in Computer Science & Engineering
 Timeline: 2024 — Present
 Focus: Systems Engineering, Algorithm Analysis, Database Architecture`,
@@ -126,7 +126,7 @@ Focus: Systems Engineering, Algorithm Analysis, Database Architecture`,
           text: `Email: ${PORTFOLIO_OWNER.email}
 Instagram: @mahdixoneshot
 Facebook: Mahdi Islam Chowdhury
-Location: Sylhet, Bangladesh`,
+Location: sylhet, Bangladesh`,
         });
         break;
 

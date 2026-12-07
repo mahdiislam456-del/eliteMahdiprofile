@@ -218,7 +218,7 @@ export default function SplashPreloader({ onComplete }: SplashPreloaderProps) {
             <span aria-hidden="true" className="text-[#71809A]">·</span>
             <span className="text-[#34D399]">Systems</span>
             <span aria-hidden="true" className="text-[#71809A]">·</span>
-            <span>Sylhet</span>
+            <span>sylhet</span>
           </p>
         </motion.div>
 

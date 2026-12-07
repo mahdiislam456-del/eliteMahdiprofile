@@ -5,7 +5,7 @@ export const PORTFOLIO_OWNER = {
   shortName: 'Mahdi',
   tagline: 'Full-Stack Developer · Systems Engineer · ML Enthusiast',
   institution: 'Metropolitan University',
-  location: 'Sylhet, Bangladesh',
+  location: 'sylhet, Bangladesh',
   email: 'mahdiislam456@gmail.com',
   instagram: 'https://www.instagram.com/mahdixoneshot?stkn=MWhsc291MGJkbXh0cw%3D%3D&utm_source=qr',
   facebook: 'https://www.facebook.com/share/1PWBMP3egL/?mibextid=wwXIfr',
@@ -212,7 +212,7 @@ export const TIMELINE: TimelineItem[] = [
     period: '2024 — Present',
     role: 'Computer Science & Engineering Student',
     organization: 'Metropolitan University',
-    location: 'Sylhet, Bangladesh',
+    location: 'sylhet, Bangladesh',
     status: 'Currently Enrolled',
     highlight: 'Rigorous academic curriculum covering systems programming, advanced data structures, and database engineering.',
     details: [
@@ -225,7 +225,7 @@ export const TIMELINE: TimelineItem[] = [
     period: '2024 — Present',
     role: 'Full-Stack & Systems Project Builder',
     organization: 'Independent Engineering',
-    location: 'Sylhet / Remote',
+    location: 'sylhet / Remote',
     status: 'Active Builder',
     highlight: 'Designing and deploying practical utilities that solve concrete day-to-day problems.',
     details: [

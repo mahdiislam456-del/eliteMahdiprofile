@@ -260,7 +260,7 @@ export const TRANSLATIONS: Record<LanguageCode, PortfolioTranslations> = {
     },
     hero: {
       university: 'Metropolitan University',
-      location: 'Sylhet, Bangladesh',
+      location: 'sylhet, Bangladesh',
       department: 'CS & Engineering',
       headlinePrefix: 'Building rigorous software with ',
       headlineAccentOne: 'curiosity',
@@ -287,7 +287,7 @@ export const TRANSLATIONS: Record<LanguageCode, PortfolioTranslations> = {
       statArtifacts: 'Major Software Artifacts',
       statFrameworks: 'Core Languages & Frameworks',
       statLogic: 'Custom-Built Systems Logic',
-      statCity: 'SYLHET',
+      statCity: 'sylhet',
       statUniversity: 'Metropolitan University',
     },
     marquee: [
@@ -525,7 +525,7 @@ export const TRANSLATIONS: Record<LanguageCode, PortfolioTranslations> = {
           period: '2024 — Present',
           role: 'Computer Science & Engineering Student',
           organization: 'Metropolitan University',
-          location: 'Sylhet, Bangladesh',
+          location: 'sylhet, Bangladesh',
           status: 'Currently Enrolled',
           highlight:
             'Rigorous academic curriculum covering systems programming, advanced data structures, and database engineering.',
@@ -539,7 +539,7 @@ export const TRANSLATIONS: Record<LanguageCode, PortfolioTranslations> = {
           period: '2024 — Present',
           role: 'Full-Stack & Systems Project Builder',
           organization: 'Independent Engineering',
-          location: 'Sylhet / Remote',
+          location: 'sylhet / Remote',
           status: 'Active Builder',
           highlight:
             'Designing and deploying practical utilities that solve concrete day-to-day problems.',
@@ -572,14 +572,14 @@ export const TRANSLATIONS: Record<LanguageCode, PortfolioTranslations> = {
       headingSuffix: ', relentless practice, and systems ambition.',
       p1Prefix: 'I am ',
       p1Suffix:
-        ', a computer science student at Metropolitan University in Sylhet, Bangladesh. I believe software engineering is at its best when it solves tangible human problems without unnecessary friction.',
+        ', a computer science student at Metropolitan University in sylhet, Bangladesh. I believe software engineering is at its best when it solves tangible human problems without unnecessary friction.',
       p2: 'My engineering repertoire spans foundational memory and algorithmic analysis in C and C++, enterprise object hierarchies in Java, full-stack reactive applications in React and Vite, Python desktop consoles in Qt, and normalized relational databases across MySQL and SQLite.',
       p3: 'Every project I build is motivated by a real obstacle: automating university cover page formatting to save hundreds of students hours of tedious alignment, or building a high-speed attendance console to eliminate paper roll-call latency.',
       ctaHire: 'Initiate Conversation',
       ctaGithub: 'Inspect GitHub Profile',
       card1Title: 'Academic Base',
       card1Body:
-        'Metropolitan University, Sylhet. Dedicated to mastering algorithms, data structures, and computer organization from first principles.',
+        'Metropolitan University, sylhet. Dedicated to mastering algorithms, data structures, and computer organization from first principles.',
       card2Title: 'Key Production Artifacts',
       card2Body:
         'Dynamic QR Attendance (EduFlow Portal), Spectrum DP (Autonomous Trading Simulation), and Runtime Survivor (Algorithmic Combat Arena).',
@@ -587,7 +587,7 @@ export const TRANSLATIONS: Record<LanguageCode, PortfolioTranslations> = {
       card3Body:
         'Aiming to join top-tier software engineering teams, architecting distributed systems and high-throughput developer platforms.',
       specLocationLabel: 'Location:',
-      specLocationVal: 'Sylhet, Bangladesh',
+      specLocationVal: 'sylhet, Bangladesh',
       specFocusLabel: 'Focus Areas:',
       specFocusVal: 'Systems / Full-Stack / ML',
       specStatusLabel: 'Status:',
@@ -615,7 +615,7 @@ export const TRANSLATIONS: Record<LanguageCode, PortfolioTranslations> = {
       top: 'Top',
       copyright: 'MAHDI ISLAM CHOWDHURY. ALL RIGHTS RESERVED.',
       engineeredWith: 'Engineered with React 19 & Tailwind CSS',
-      craftedIn: 'Crafted in Sylhet',
+      craftedIn: 'Crafted in sylhet',
     },
     contact: {
       kicker: 'Direct Communication · Shortcut C',
@@ -641,7 +641,7 @@ export const TRANSLATIONS: Record<LanguageCode, PortfolioTranslations> = {
       messageLabel: 'Project Details',
       messagePlaceholder: 'Share timeline, goals, or scope...',
       submitBtn: 'Transmit Inquiry',
-      basedIn: 'Sylhet, Bangladesh · Metropolitan University',
+      basedIn: 'sylhet, Bangladesh · Metropolitan University',
     },
     palette: {
       placeholder:
