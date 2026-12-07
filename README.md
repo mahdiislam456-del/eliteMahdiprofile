@@ -18,3 +18,9 @@ View your app in AI Studio: https://ai.studio/apps/bb394795-43ef-4a60-86d3-3b9d6
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm start`
+
+## Deploy to GitHub Pages
+
+Pushes to `main` build and deploy the site using GitHub Actions. For the first deployment, set the repository's Pages source to **GitHub Actions** under **Settings → Pages**.
+
+The site will be available at: https://mahdiislam456-del.github.io/eliteMahdiprofile/
