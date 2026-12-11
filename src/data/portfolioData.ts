@@ -9,7 +9,7 @@ export const PORTFOLIO_OWNER = {
   email: 'mahdiislam456@gmail.com',
   instagram: 'https://www.instagram.com/mahdixoneshot?stkn=MWhsc291MGJkbXh0cw%3D%3D&utm_source=qr',
   facebook: 'https://www.facebook.com/share/1PWBMP3egL/?mibextid=wwXIfr',
-  github: 'https://github.com/MahdiIslamChowdhury',
+  github: 'https://github.com/mahdiislam456-del',
   avatarUrl: 'https://vgbujcuwptvheqijyjbe.supabase.co/storage/v1/object/public/hmac-uploads/uploads/502c6c77-20b9-4eb4-a18c-0489a2380e48/1790280401946-4fb90422/WhatsApp_Image_2026-09-25_at_2.05.41_AM.jpeg',
   status: 'Open for engineering roles, research & high-impact projects',
   bio: `I am Mahdi Islam Chowdhury, a full-stack developer and student at Metropolitan University, building practical software with a curious mind and a systems-first approach. I bridge deep fundamental computer science—from C/C++ memory mechanics and Java enterprise OOP—to high-velocity modern web apps in React, Vite, Node, and machine learning architectures.`
@@ -33,7 +33,7 @@ export const PROJECTS: Project[] = [
       'Integrated medical leave and absence application engine with file attachment and instructor review status'
     ],
     architecture: 'Client-server authentication pipeline with signed token payloads embedded in time-expiring QR matrices. Real-time state synchronization tracks active classroom presence.',
-    githubUrl: 'https://github.com/MahdiIslamChowdhury',
+    githubUrl: 'https://github.com/mahdiislam456-del',
     accentColor: '#34D399',
     status: 'Production'
   },
@@ -54,7 +54,7 @@ export const PROJECTS: Project[] = [
       'Comprehensive risk telemetry tracking portfolio yield, swapping latency (0.041ms), and volatility nominal thresholds'
     ],
     architecture: 'High-frequency state machine pairing live market order books with an O(W) DP optimization pipeline, recalculating yield frontiers on every market tick.',
-    githubUrl: 'https://github.com/MahdiIslamChowdhury',
+    githubUrl: 'https://github.com/mahdiislam456-del',
     accentColor: '#F5C451',
     status: 'Active'
   },
@@ -75,7 +75,7 @@ export const PROJECTS: Project[] = [
       'Multi-wave scaling difficulty (Easy, Normal, Nightmare) with automated scoring and patch deployment'
     ],
     architecture: 'Client-side execution sandbox using abstract syntax tree inspection and runtime timing hooks to evaluate algorithmic complexity against simulated combat clocks.',
-    githubUrl: 'https://github.com/MahdiIslamChowdhury',
+    githubUrl: 'https://github.com/mahdiislam456-del',
     accentColor: '#38BDF8',
     status: 'Production'
   }
